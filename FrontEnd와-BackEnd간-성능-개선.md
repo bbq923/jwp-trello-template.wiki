@@ -12,12 +12,12 @@
 * HTTP Request Header의 If-Modified-Since의 용도는?
 * HTTP Response Header의 Cache-Control, Age, Expires의 용도는?
 * HTTP Header에서 ETag, If-None-Match의 용도는?
-* HTTP 캐싱 문서 참고해 정리
+* [HTTP 캐싱](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/http-caching) 문서 참고해 정리
 
 ## HTTP Compression
 * HTTP Header의 Accept-encoding, Content-encoding, gzip 가 무엇이며, 용도는?
 * 어떤 컨텐츠를 압축하는 것이 의미가 있는가? 모든 컨텐츠를 압축하는 것이 의미있는가?
-* 텍스트 기반 자산의 인코딩 및 전송 크기 최적화 문서 참고해 정리
+* [텍스트 기반 자산의 인코딩 및 전송 크기 최적화](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/optimize-encoding-and-transfer) 문서 참고해 정리
 
 ## 브라우저의 웹 자원 요청 방식
 * 다음 이미지는 쿠팡의 request 요청을 크롬 도구에서 확인한 결과이다.
@@ -38,4 +38,4 @@
 ## HTTP 1.1과 HTTP 2.0의 차이점은?
 * HTTP 2.0은 HTTP 1.1의 한계를 극복하고 개선하기 위해 등장했다.
 * HTTP 1.1의 한계는 무엇이며, HTTP 2.0은 이를 어떻게 극복하고 있는가?
-* HTTP 2.0: The New Web Standard and Issue 문서 참고해 정리
+* [HTTP 2.0: The New Web Standard and Issue](http://goo.gl/paAv3t) 문서 참고해 정리
