@@ -1,0 +1,41 @@
+## 네트워크에서 Bandwidth와 Latency
+* Bandwidth란?
+* Latency란?
+
+## 웹 자원 캐시
+* 다음 이미지는 naver의 request 요청을 크롬 도구에서 확인한 결과이다.
+* 이미지의 status를 보면 304 statuc code와 200 status code(from cache)를 확인할 수 있다.
+* 이 두 code의 역할과 이 같은 status code를 받기 위한 web server 설정 방법은?
+![](https://firebasestorage.googleapis.com/v0/b/nextstep-real.appspot.com/o/lesson-attachments%2F-KpXmkFtOno8TlEtnvVS%2Fnaver_status_code1.jpg?alt=media&token=765b9e07-7693-44a3-9566-1a5a3930eb11)
+
+## 웹 자원 캐시
+* HTTP Request Header의 If-Modified-Since의 용도는?
+* HTTP Response Header의 Cache-Control, Age, Expires의 용도는?
+* HTTP Header에서 ETag, If-None-Match의 용도는?
+* HTTP 캐싱 문서 참고해 정리
+
+## HTTP Compression
+* HTTP Header의 Accept-encoding, Content-encoding, gzip 가 무엇이며, 용도는?
+* 어떤 컨텐츠를 압축하는 것이 의미가 있는가? 모든 컨텐츠를 압축하는 것이 의미있는가?
+* 텍스트 기반 자산의 인코딩 및 전송 크기 최적화 문서 참고해 정리
+
+## 브라우저의 웹 자원 요청 방식
+* 다음 이미지는 쿠팡의 request 요청을 크롬 도구에서 확인한 결과이다.
+* 요청 과정을 살펴보니 한 번에 하나의 자원을 요청하는 것이 아니라 동시에 여러 개의 자원을 요청하고 있는 것을 확인할 수 있다.
+* 브라우저가 웹 자원을 요청하는 방식과 이를 개선해 성능을 높이기 위한 전략은?
+![](https://firebasestorage.googleapis.com/v0/b/nextstep-real.appspot.com/o/lesson-attachments%2F-KpXmkFtOno8TlEtnvVS%2Fcoupang.jpg?alt=media&token=e64c2351-d576-40ac-94e1-0d908cd574b6)
+
+## HTTP Connection
+* 병렬(parallel) Connection, 지속(persistent) Connection, 파이프라인(pipeline) Connection이란?
+* HTTP Header에서 Connection의 Keep-Alive 동작 방식은? Keep-Alive 설정 방법은?
+* Connection 설정에 Keep-Alive 외에 어떤 설정이 있으며 용도는?
+
+## 서버 요청 수를 줄인다.
+* CSS Sprite란?
+* data: 스키마를 활용해 이미지를 html 인라인으로 다운로드하는 방법은?
+* Javascript 수를 최소화하는 방법은?
+
+## HTTP 1.1과 HTTP 2.0의 차이점은?
+* HTTP 2.0은 HTTP 1.1의 한계를 극복하고 개선하기 위해 등장했다.
+* HTTP 1.1의 한계는 무엇이며, HTTP 2.0은 이를 어떻게 극복하고 있는가?
+* HTTP 2.0: The New Web Standard and Issue 문서 참고해 정리
