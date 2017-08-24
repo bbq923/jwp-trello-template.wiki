@@ -1,6 +1,12 @@
 ## 네트워크에서 Bandwidth와 Latency
 * Bandwidth란?
+  * 단위 시간당 실어 나를 수 있는 bit 수(Mbps, Gbps)
 * Latency란?
+  * 하나의 데이터 패킷을 한 지점에서 다른 지점으로 보내는데 소요되는 시간. delay 라고도 한다. 4가지 종류가 있다.
+    * nodal processing: 비트 에러를 검사한다. output 링크를 결정한다. 보통 밀리세컨드 단위의 적은 시간이 소요되는 작업
+    * queueing delay: output 링크에서 전송되기를 기다리는 시간. 라우터의 혼잡 레벨에 좌우된다.
+    * transmission delay: L = 패킷 길이 (bits), R = 링크 대역폭 (bps) 일때, L/R 이다.
+    * propagation delay: d = 링크의 물리적인 길이, s = 매체의 전달 속도 일때, d/s 이다. 
 
 ## 웹 자원 캐시
 * 다음 이미지는 naver의 request 요청을 크롬 도구에서 확인한 결과이다.
