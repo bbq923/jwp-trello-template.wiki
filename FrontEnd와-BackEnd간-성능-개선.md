@@ -17,8 +17,11 @@
 
 ## 웹 자원 캐시
 * HTTP Request Header의 If-Modified-Since의 용도는?
+  * 서버에 resource의 마지막 갱신일로부터 변경사항이 있는지 물어본다. 변경사항이 없다면 304 NOT-MODIFIED 응답을 받게 된다.
 * HTTP Response Header의 Cache-Control, Age, Expires의 용도는?
+  * 
 * HTTP Header에서 ETag, If-None-Match의 용도는?
+  * 서버는 ETag로 유효성 검사 토큰을 전달한다.
 * [HTTP 캐싱](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/http-caching) 문서 참고해 정리
 
 ## HTTP Compression
