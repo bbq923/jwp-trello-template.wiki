@@ -12,6 +12,7 @@
 * 다음 이미지는 naver의 request 요청을 크롬 도구에서 확인한 결과이다.
 * 이미지의 status를 보면 304 statuc code와 200 status code(from cache)를 확인할 수 있다.
 * 이 두 code의 역할과 이 같은 status code를 받기 위한 web server 설정 방법은?
+  * 200(cache)의 경우엔 아직 만료되지 않은 브라우저 캐시를 가져다 사용한다. 서버와의 네트워킹이 없다. 304는 resource의 변경사항이 있냐는 클라이언트의 질문에 대해 "없다"고 답변하는 response 이다. 
 ![](https://firebasestorage.googleapis.com/v0/b/nextstep-real.appspot.com/o/lesson-attachments%2F-KpXmkFtOno8TlEtnvVS%2Fnaver_status_code1.jpg?alt=media&token=765b9e07-7693-44a3-9566-1a5a3930eb11)
 
 ## 웹 자원 캐시
