@@ -60,4 +60,10 @@
 * Memcached 또는 redis를 활용한 cache 적용 전략은?
     * Memcached 와 redis 둘 다 in-memory 위에서 동작하는 key-value 스토리지이다. 모든 데이터는 메모리 안에 있어서 캐시 관점에서 매우 유용하다. 데이터 베이스에서 데이터를 select 해올 경우 보통 order by 작업에서 많은 비용이 소요되는데, 이런 정렬작업에서 Memcached와 redis를 사용해 매우 빠른 정렬이 가능하다. HTML 코드와 같은 작고 변하지 않는 데이터를 캐싱할 때 Memcached는 메모리 관리가 Redis만큼 복잡하지 않기 때문에 메타 데이터를 저장하는 데 비교적 작은 메모리를 사용한다. Memcached에서 지원하는 유일한 데이터 타입인 String은 오로지 읽기 전용이고 더이상의 처리가 필요 없기 때문에 데이터를 저장하기에 좋다. 또 Memcached는 Redis에 비해 수평적 확장면에서 약간 좋은 점이 있다. 기능 구현과 디자인 확장면에서 Redis보다 쉽기 때문이다. 그러나 Redis 또한 수평적 확장을 위한 클러스터링이 3.0 버전 이후에 포함되어 있다. Redis는 기본적으로 Memcached의 장점을 기반으로 개발되었기 때문에 위 두가지 상황 이외에는 Redis를 사용하는 것이 좋다.
 * Message Queue는 왜 사용해야 하나?
-    *  
+    *
+* Message Queue를 사용할 경우 성능상 유리한 점은?
+* Message Queue를 적용할 때 고려할 부분은?  
+* DB에서 master/slave 구조란?
+    * 적합한 후보 디바이스 중 선택된 master 가 다른 slave 들에 대해 단방향적인 제어권을 가지고 있는 구조를 말한다. 평시에 사용자는 master에 대해 읽기와 쓰기 작업을 수행한다. slave에는 master의 데이터가 비동기적으로 전파된다. slave는 master가 모종의 이유로 사용 불가능하거나, batch processing을 함에 있어 데이터가 최신 상태일 필요가 없을 경우 사용된다.
+* DB에서 sharding이란?
+    * 보통 수평 분할(Horizontal Partitioning)과 혼용해서 많이 사용된다. 보다 정확하게 말하자면, 수평 분할의 경우 하나의 데이터베이스에서 데이터를 처리하기 위해 스키마가 같은 복수의 테이블을 사용하는 것을 지칭한다. sharding은 물리적으로 다른 데이터베이스에 데이터를 수평 분할 방식으로 분산 저장하고 조회하는 방법을 말한다.
