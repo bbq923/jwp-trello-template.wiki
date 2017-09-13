@@ -19,7 +19,7 @@
 * HTTP Request Header의 If-Modified-Since의 용도는?
   * 서버에 resource의 마지막 갱신일로부터 변경사항이 있는지 물어본다. 변경사항이 없다면 304 NOT-MODIFIED 응답을 받게 된다.
 * HTTP Response Header의 Cache-Control, Age, Expires의 용도는?
-  * 
+  * Cache-Control 헤더는 HTTP/1.1 사양의 일부로 정의되었으며, 응답 캐싱 정책을 정의하는 데 사용된 이전 헤더(예: Expires)를 대체합니다. 모든 최신 브라우저는 Cache-Control을 지원하므로 이것만 있으면 캐싱 정책을 정의할 수 있습니다. 
 * HTTP Header에서 ETag, If-None-Match의 용도는?
   * 서버는 ETag로 유효성 검사 토큰을 전달한다.
 * [HTTP 캐싱](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/http-caching) 문서 참고해 정리
