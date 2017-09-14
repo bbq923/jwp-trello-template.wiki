@@ -19,9 +19,9 @@
 * HTTP Request Header의 If-Modified-Since의 용도는?
   * 서버에 resource의 마지막 갱신일로부터 변경사항이 있는지 물어본다. 변경사항이 없다면 304 NOT-MODIFIED 응답을 받게 된다.
 * HTTP Response Header의 Cache-Control, Age, Expires의 용도는?
-  * Cache-Control 헤더는 HTTP/1.1 사양의 일부로 정의되었으며, 응답 캐싱 정책을 정의하는 데 사용된 이전 헤더(예: Expires)를 대체합니다. 모든 최신 브라우저는 Cache-Control을 지원하므로 이것만 있으면 캐싱 정책을 정의할 수 있습니다. 
+  * Cache-Control 헤더는 HTTP/1.1 사양의 일부로 정의되었으며, 응답 캐싱 정책을 정의하는 데 사용된 이전 헤더(예: Expires)를 대체합니다. 모든 최신 브라우저는 Cache-Control을 지원하므로 이것만 있으면 캐싱 정책을 정의할 수 있습니다. Age는 Cache-Control 헤더 값으로 전달됩니다. max-age=120 이런 식으로 표시될 경우 해당 응답이 120초간 캐싱되어 사용 가능함을 나타냅니다. Expires는 Cache-Control이 사양에 추가되기 전 응답 캐시가 만료되는 기간을 표시하는 데 사용되었습니다. 
 * HTTP Header에서 ETag, If-None-Match의 용도는?
-  * 서버는 ETag로 유효성 검사 토큰을 전달한다.
+  * 서버는 ETag로 유효성 검사 토큰을 전달한다. 브라우저가 캐시가 만료된 리소스에 대해 서버에 요청을 하면, 서버는 요청의  ETag와 리소스의 ETag를 비교합니다. 변경사항이 없다면 응답으로 데이터를 포함하지 않는 304 Not Modified 코드와 Cache-Control에 캐싱 정책을 정의하여 반환합니다. 브라우저는 변경되지 않은 리소스를 재차 다운로드할 필요가 없어지므로 시간과 대역폭이 절약됩니다. 브라우저가 서버에 요청 리소스의 ETag를 전달할 때 사용하는 헤더가 If-None-Match 입니다. If-None-Match: [ETag value] 와 같은 형태로 전달합니다. 
 * [HTTP 캐싱](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/http-caching) 문서 참고해 정리
 
 ## HTTP Compression
